@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"All cruelty springs from weakness."</p>
-> <p>- Seneca</p>
+> <p>"There are no second chances in life, except to feel remorse."</p>
+> <p>- Carlos Ruiz Zafon</p>
