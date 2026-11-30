@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"There are no second chances in life, except to feel remorse."</p>
-> <p>- Carlos Ruiz Zafon</p>
+> <p>"Don't wait for the right opportunity: create it."</p>
+> <p>- George Bernard Shaw</p>
