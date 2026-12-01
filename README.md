@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"Don't wait for the right opportunity: create it."</p>
-> <p>- George Bernard Shaw</p>
+> <p>"Worry is a waste of emotional reserve."</p>
+> <p>- Ayn Rand</p>
