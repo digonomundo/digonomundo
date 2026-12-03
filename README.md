@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"Worry is a waste of emotional reserve."</p>
-> <p>- Ayn Rand</p>
+> <p>"Even the smallest person can change the course of the future."</p>
+> <p>- J.R.R. Tolkien</p>
