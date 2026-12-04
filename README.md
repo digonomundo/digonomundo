@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"Even the smallest person can change the course of the future."</p>
-> <p>- J.R.R. Tolkien</p>
+> <p>"Life is a series of choices and all we can do is make them."</p>
+> <p>- Kamal Ravikant</p>
