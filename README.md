@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"Life is a series of choices and all we can do is make them."</p>
-> <p>- Kamal Ravikant</p>
+> <p>"Do your duty and a little more and the future will take care of itself."</p>
+> <p>- Andrew Carnegie</p>
