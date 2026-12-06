@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"Do your duty and a little more and the future will take care of itself."</p>
-> <p>- Andrew Carnegie</p>
+> <p>"Always try to be a little kinder than necessary."</p>
+> <p>- James Matthew Barrie</p>
