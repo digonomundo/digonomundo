@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"Always try to be a little kinder than necessary."</p>
-> <p>- James Matthew Barrie</p>
+> <p>"When it comes to mastering a skill, time is the magic ingredient."</p>
+> <p>- Robert Greene</p>
