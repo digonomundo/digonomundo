@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"When it comes to mastering a skill, time is the magic ingredient."</p>
-> <p>- Robert Greene</p>
+> <p>"No idea, no matter how good, will work if it doesn't get used."</p>
+> <p>- Peter A. Cohen</p>
