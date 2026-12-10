@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"No idea, no matter how good, will work if it doesn't get used."</p>
-> <p>- Peter A. Cohen</p>
+> <p>"A life without a cause is a life without effect."</p>
+> <p>- Paulo Coelho</p>
