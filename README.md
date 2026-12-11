@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"A life without a cause is a life without effect."</p>
-> <p>- Paulo Coelho</p>
+> <p>"Sometimes it is more important to discover what one cannot do, than what one can do."</p>
+> <p>- Lin Yutang</p>
