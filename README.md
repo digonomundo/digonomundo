@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"Sometimes it is more important to discover what one cannot do, than what one can do."</p>
-> <p>- Lin Yutang</p>
+> <p>"If you want the best the world has to offer, offer the world your best."</p>
+> <p>- Neale Donald Walsch</p>
