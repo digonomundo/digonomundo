@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"If you want the best the world has to offer, offer the world your best."</p>
-> <p>- Neale Donald Walsch</p>
+> <p>"Respect is earned by effort not age, all things age without effort."</p>
+> <p>- C. Sean McGee</p>
