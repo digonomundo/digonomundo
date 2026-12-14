@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"Respect is earned by effort not age, all things age without effort."</p>
-> <p>- C. Sean McGee</p>
+> <p>"Your worth consists in what you are and not in what you have."</p>
+> <p>- Thomas Edison</p>
