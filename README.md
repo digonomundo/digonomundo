@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"Your worth consists in what you are and not in what you have."</p>
-> <p>- Thomas Edison</p>
+> <p>"Instead of being intimidated by the limitations, be inspired to find new ways around them."</p>
+> <p>- Ralph Marston</p>
