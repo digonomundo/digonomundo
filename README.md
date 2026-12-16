@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"Instead of being intimidated by the limitations, be inspired to find new ways around them."</p>
-> <p>- Ralph Marston</p>
+> <p>"Only the educated are free."</p>
+> <p>- Epictetus</p>
