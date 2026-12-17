@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"Only the educated are free."</p>
-> <p>- Epictetus</p>
+> <p>"You can't get to a place that you don't believe exists."</p>
+> <p>- Unknown</p>
