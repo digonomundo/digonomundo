@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"You can't get to a place that you don't believe exists."</p>
-> <p>- Unknown</p>
+> <p>"You must either modify your dreams or magnify your skills."</p>
+> <p>- Jim Rohn</p>
