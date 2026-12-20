@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"You must either modify your dreams or magnify your skills."</p>
-> <p>- Jim Rohn</p>
+> <p>"Nothing is more real than nothing."</p>
+> <p>- Samuel Beckett</p>
