@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"Nothing is more real than nothing."</p>
-> <p>- Samuel Beckett</p>
+> <p>"Life is the art of drawing sufficient conclusions from insufficient premises."</p>
+> <p>- Samuel Butler</p>
