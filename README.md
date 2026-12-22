@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"Life is the art of drawing sufficient conclusions from insufficient premises."</p>
-> <p>- Samuel Butler</p>
+> <p>"If you can't fly, run. If you can't run, walk. If you can't walk, crawl, but by all means, keep moving."</p>
+> <p>- Martin Luther King, Jr.</p>
