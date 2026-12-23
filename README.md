@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"If you can't fly, run. If you can't run, walk. If you can't walk, crawl, but by all means, keep moving."</p>
-> <p>- Martin Luther King, Jr.</p>
+> <p>"We never know the love of a parent till we become parents ourselves."</p>
+> <p>- Henry Ward Beecher</p>
