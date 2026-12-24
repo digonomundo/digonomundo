@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"We never know the love of a parent till we become parents ourselves."</p>
-> <p>- Henry Ward Beecher</p>
+> <p>"The future doesn't belong to the faint-hearted; it belongs to the brave."</p>
+> <p>- Ronald Reagan</p>
