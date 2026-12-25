@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"The future doesn't belong to the faint-hearted; it belongs to the brave."</p>
-> <p>- Ronald Reagan</p>
+> <p>"Dreams are the royal road to the unconscious."</p>
+> <p>- Sigmund Freud</p>
