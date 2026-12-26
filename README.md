@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"Dreams are the royal road to the unconscious."</p>
-> <p>- Sigmund Freud</p>
+> <p>"The secret of change is to focus all your energy not on fighting the old, but on building the new."</p>
+> <p>- Dan Millman</p>
