@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"When you reach the top of the mountain, keep climbing."</p>
-> <p>- Zen Proverb</p>
+> <p>"It is useless to meet revenge with revenge; it will heal nothing."</p>
+> <p>- J.R.R. Tolkien</p>
