@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"It is useless to meet revenge with revenge; it will heal nothing."</p>
-> <p>- J.R.R. Tolkien</p>
+> <p>"I'm an optimist by choice not by stupidity."</p>
+> <p>- Yanni</p>
