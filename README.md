@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"I'm an optimist by choice not by stupidity."</p>
-> <p>- Yanni</p>
+> <p>"Do Something. If it works, do more of it. If it doesn't, do something else."</p>
+> <p>- Franklin D. Roosevelt</p>
