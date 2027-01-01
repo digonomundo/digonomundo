@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"Fishing is much more than fish."</p>
-> <p>- Herbert Hoover</p>
+> <p>"Confidence breeds beauty."</p>
+> <p>- Estee Lauder</p>
