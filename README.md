@@ -48,5 +48,5 @@ if hired {
 ```
 
 ### 📜 Quote of the day:
-> <p>"Confidence breeds beauty."</p>
-> <p>- Estee Lauder</p>
+> <p>"To be truly positive in the eyes of some, you have to risk appearing negative in the eyes of others."</p>
+> <p>- Criss Jami</p>
